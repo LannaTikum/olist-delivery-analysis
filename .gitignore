@@ -1,0 +1,12 @@
+# Raw data and the database stay on your computer (too big, and the
+# dataset has its own licence terms). Link to Kaggle instead.
+data/*.csv
+*.duckdb
+*.duckdb.wal
+output/*.csv
+
+# Personal study notes stay on your computer
+START-HERE.md
+docs/STUDY-GUIDE.md
+docs/my-notes.md
+docs/github-steps.md
