@@ -25,7 +25,7 @@ Based on 96,470 delivered orders bought between September 2016 and August 2018.
 ## Dashboard
 
 An interactive web dashboard in two parts, with a state filter and hover details:
-**[dashboard/index.html](dashboard/index.html)** (download it and open it in any browser; it needs an internet connection to load the chart library).
+**[Open the live dashboard](https://lannatikum.github.io/olist-delivery-analysis/dashboard/)**. The source file is [dashboard/index.html](dashboard/index.html).
 
 1. **How often are parcels late?** Delivered orders, on-time rate, late rate and average days; late rate by month; late rate by state.
 2. **Why, and does it hurt reviews?** Average stars for on-time and late orders; stars by days late; late seller hand-offs; days at the shop against days on the road.
